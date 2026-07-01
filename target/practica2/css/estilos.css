@@ -1,0 +1,265 @@
+/* Importamos la fuente desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Racing+Sans+One&display=swap');
+
+
+video{
+   
+    width: 100%; /* Evita que el video se desborde */
+    height: auto; /* Mantiene la proporción del video */
+}
+
+mi-cabecera img {
+    width: 140px;  /* Ajusta el tamaño que prefieras */
+    height: auto;  /* Para que mantenga la proporción */
+}
+
+/* Estilo global para centrar todo el contenido */
+body {
+    background-color: #ffffff00;
+    font-family: "Poppins", sans-serif;
+    padding: 20px;
+}
+
+mi-pie {
+    
+    text-align: center;
+    font-size: 18px;
+    font-family: Racing Sans One;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1); /* Sombra sutil en la parte superior */
+}
+
+mi-pie .social-media {
+    margin-bottom: 15px; /* Espacio entre redes sociales y contacto */
+}
+
+mi-pie .social-media a {
+    color: #900000; /* Iconos en blanco */
+    margin: 0 10px; /* Espacio entre íconos */
+    font-size: 24px; /* Tamaño de los íconos */
+    transition: color 0.3s ease; /* Transición suave al pasar el mouse */
+}
+
+mi-pie .social-media a:hover {
+    color: #ffcc00; /* Cambia el color al pasar el mouse (amarillo) */
+}
+
+mi-pie .contact-info {
+    margin-top: 10px; /* Espacio entre redes sociales y contacto */
+}
+
+mi-pie .contact-info a {
+    color: #900000; /* Color del enlace de teléfono */
+    text-decoration: none; /* Quita el subrayado del enlace */
+    font-weight: bold; /* Texto en negrita */
+    transition: color 0.3s ease; /* Transición suave al pasar el mouse */
+}
+
+mi-pie .contact-info a:hover {
+    color: #ffcc00; /* Cambia el color al pasar el mouse (amarillo) */
+}
+
+
+/* Envolver todo en un contenedor de Bootstrap */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* Cada sección como una card */
+section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: rgb(255, 249, 248);
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Título principal */
+h1 {
+    text-align:left;
+    font-family: Racing Sans One;
+    font-size:36px;
+    color:#9a0000;
+    margin-bottom: 30px;
+}
+
+/* Títulos de secciones */
+h2 {
+    font-size: 28px;
+    font-family: Racing Sans One;
+    
+    margin-bottom: 20px;
+    border-bottom: 2px solid #9a0000;
+    padding-bottom: 5px;
+}
+
+h3{
+    font-size: 24px;
+    font-family:Racing Sans One;
+    color:#000000;
+    margin-bottom: 20px;
+}
+
+h5{
+    font-size: 18px;
+    font-family:Racing Sans One;
+    color:#000000;
+    margin-bottom: 20px;
+}
+
+/* Productos como cards */
+.producto {
+    display: inline-block;
+    width: calc(33% - 20px);  /* 3 productos por fila */
+    margin: 10px;
+    padding: 15px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    vertical-align: top;
+    text-align: center;
+}
+
+/* Imágenes de productos */
+.producto img {
+    max-width: 100%;
+    
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.mi-contenedor {
+    background-color: #ffffff; /* Cambia el color de fondo */
+    padding: 20px; /* Añade padding */
+    border-radius: 10px; /* Añade bordes redondeados */
+    box-shadow: 0 4px 8px rgba(127, 36, 36, 0.1); /* Añade una sombra */
+}
+
+/* Botones estilo Bootstrap */
+.mi-boton {
+    background-color: #900000;
+    font-family: Racing Sans One;;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.mi-boton:hover {
+    background-color: #ea0404;
+    color: rgb(255, 255, 255);
+
+}
+
+p {
+    font-size: 14px;
+    color: #000000;
+    margin: 5px 0;
+}
+.a{
+    color:#900000;
+}
+
+.custom-carousel-icon {
+    color: rgb(174, 0, 0); 
+    font-size: 2rem; /* Ajusta el tamaño */
+}
+
+/* Animación de desvanecimiento */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Animación de desplazamiento */
+@keyframes slideIn {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Aplicar animaciones a las tarjetas */
+.card.mi-card {
+    animation: fadeIn 1s ease-in-out;
+}
+
+.card-body {
+    animation: slideIn 1s ease-in-out;
+}
+
+
+/* Responsivo para que en pantallas pequeñas se vean de 1 o 2 por fila */
+@media (max-width: 992px) {
+    .producto {
+        width: calc(49% - 20px);  /* 2 productos por fila */
+    }
+}
+
+@media (max-width: 576px) {
+    .producto {
+        width: 100%;  /* 1 producto por fila */
+    }
+}
+
+.ticket {
+    display: inline-block; /* Ajusta el ancho al contenido */
+    padding: 20px;
+    margin: 0 auto; /* Centra horizontalmente */
+    background: #f8f8f8;
+    border: 2px dashed #000;
+    font-family: "Courier New", monospace;
+    color: #333;
+    text-align: center;
+    max-width: 100%; /* Evita que se desborde en pantallas pequeñas */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra para mejor visualización */
+}
+
+.ticket-header {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.ticket-table {
+    width: 100%; /* La tabla ocupará todo el ancho del contenedor */
+    border-collapse: collapse;
+}
+
+.ticket-table th,
+.ticket-table td {
+    border-bottom: 1px solid #ccc;
+    padding: 8px;
+    text-align: center; /* Centra el contenido de las celdas */
+}
+
+.ticket-table th {
+    background-color: #ddd;
+    font-weight: bold;
+}
+
+.ticket-footer {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+#contenido-ticket {
+    display: flex; /* Activa el modelo de caja flexible */
+    justify-content: center; /* Centra horizontalmente */
+    align-items: flex-start; /* Opcional: alinea al inicio verticalmente */
+    padding: 20px;
+    box-sizing: border-box;
+}
+

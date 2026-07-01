@@ -1,0 +1,13 @@
+tienda\ProductoBD.class
+tienda\DetallePedido.class
+tienda\CancelarPedido.class
+tienda\PedidoBD.class
+tienda\ProcesarPedido.class
+tienda\Tramitacion.class
+tienda\BuscarProductos.class
+tienda\Registro.class
+tienda\UsuarioBD.class
+tienda\LogoutServlet.class
+tienda\AccesoBD.class
+tienda\Producto.class
+tienda\Login.class
