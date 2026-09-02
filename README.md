@@ -32,3 +32,7 @@ La aplicación sigue el patrón **Modelo-Vista-Controlador (MVC)** e incluye cat
 ## Créditos
 
 Las imágenes de los productos proceden de [Singularu](https://singularu.com/) y pertenecen a sus respectivos titulares. Se utilizan únicamente con fines académicos y sin finalidad comercial. Retro Shop no está afiliada a Singularu.
+
+## Vídeo de demostración
+
+[Ver demostración de Retro Shop](./Demostracion-tienda.mp4)
