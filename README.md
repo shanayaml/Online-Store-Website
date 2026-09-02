@@ -35,4 +35,4 @@ Las imágenes de los productos proceden de [Singularu](https://singularu.com/) y
 
 ## Vídeo de demostración
 
-[Ver demostración de Retro Shop](./Demostracion-tienda.mp4)
+[Ver demostración de Retro Shop](https://youtu.be/lj7bb_HBYFo)
